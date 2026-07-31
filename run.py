@@ -1,3 +1,3 @@
-import kp
+import uncode
 
-kp.current_wifi()
+uncode.current_wifi()
